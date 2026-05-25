@@ -1,1861 +1,1871 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Drama On The Go | Statement Jewelry for the Nakhra in You</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <style>
-        :root {
-            --bg-cream: #fbf6f0;
-            --bg-warm: #f5efe6;
-            --text-black: #1a1a1a;
-            --text-dark: #2d2d2d;
-            --text-muted: #6b6b6b;
-            --accent-gold: #c9a96e;
-            --accent-warm: #d4a574;
-            --border-light: #e8e0d4;
-            --border-dark: #1a1a1a;
-            --shadow-soft: 0 4px 30px rgba(0,0,0,0.06);
-            --shadow-medium: 0 8px 40px rgba(0,0,0,0.1);
-            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    <title>Customized Gifts by Aswini | Personalized Gifts India</title>
+    <meta name="description" content="One stop destination for all your gifting needs. 1700+ Happy Customers. Shipping all over India. Customized gifts for every occasion.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            200: '#fbcfe8',
+                            300: '#f9a8d4',
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                            700: '#be185d',
+                            800: '#9d174d',
+                            900: '#831843',
+                            950: '#500724',
+                        },
+                        gold: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                            800: '#92400e',
+                            900: '#78350f',
+                        },
+                        cream: '#faf8f5',
+                        charcoal: '#1a1a2e',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        script: ['Great Vibes', 'cursive'],
+                    },
+                }
+            }
         }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        html { scroll-behavior: smooth; }
+    </script>
+    
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        /* Custom Styles & Animations */
+        :root {
+            --brand-primary: #be185d;
+            --brand-secondary: #f59e0b;
+        }
         
         body {
-            font-family: 'Montserrat', sans-serif;
-            background-color: var(--bg-cream);
-            color: var(--text-black);
+            font-family: 'Inter', sans-serif;
+            background-color: #faf8f5;
             overflow-x: hidden;
         }
-
-        /* ===== SCROLLBAR ===== */
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: var(--bg-cream); }
-        ::-webkit-scrollbar-thumb { background: var(--text-black); border-radius: 3px; }
-
-        /* ===== NAVIGATION ===== */
-        .navbar {
-            position: fixed;
-            top: 0; left: 0; right: 0;
-            z-index: 1000;
-            padding: 20px 60px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            transition: var(--transition);
-            background: transparent;
+        
+        /* Lenis */
+        html.lenis, html.lenis body {
+            height: auto;
         }
-
-        .navbar.scrolled {
-            background: rgba(251, 246, 240, 0.95);
-            backdrop-filter: blur(20px);
-            padding: 15px 60px;
-            box-shadow: var(--shadow-soft);
+        .lenis.lenis-smooth {
+            scroll-behavior: auto !important;
         }
-
-        .logo-text {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.8rem;
-            font-weight: 300;
-            letter-spacing: 6px;
-            text-transform: uppercase;
-            color: var(--text-black);
+        .lenis.lenis-smooth [data-lenis-prevent] {
+            overscroll-behavior: contain;
         }
-
-        .logo-text span {
-            font-weight: 600;
-            font-style: italic;
+        .lenis.lenis-stopped {
+            overflow: hidden;
         }
-
-        .nav-links {
-            display: flex;
-            gap: 40px;
-            list-style: none;
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
         }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 2.5px;
-            text-transform: uppercase;
-            position: relative;
-            padding-bottom: 5px;
-            transition: var(--transition);
+        ::-webkit-scrollbar-track {
+            background: #faf8f5;
         }
-
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: 0; left: 0;
-            width: 0; height: 1px;
-            background: var(--text-black);
-            transition: var(--transition);
+        ::-webkit-scrollbar-thumb {
+            background: #be185d;
+            border-radius: 4px;
         }
-
-        .nav-links a:hover::after { width: 100%; }
-
-        .nav-icons {
-            display: flex;
-            gap: 25px;
-            align-items: center;
+        
+        /* Hero Gradient Mesh */
+        .hero-mesh {
+            background: 
+                radial-gradient(ellipse at 20% 50%, rgba(219, 39, 119, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(245, 158, 11, 0.1) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 80%, rgba(219, 39, 119, 0.08) 0%, transparent 50%);
         }
-
-        .nav-icons a, .nav-icons button {
-            color: var(--text-black);
-            font-size: 1.1rem;
-            background: none;
-            border: none;
-            cursor: pointer;
-            position: relative;
-            transition: var(--transition);
+        
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
         }
-
-        .nav-icons a:hover, .nav-icons button:hover { transform: scale(1.1); }
-
-        .cart-count {
-            position: absolute;
-            top: -8px; right: -8px;
-            background: var(--text-black);
-            color: var(--bg-cream);
-            font-size: 0.6rem;
-            width: 18px; height: 18px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 600;
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
         }
-
-        /* ===== HERO SECTION ===== */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+        .animate-float-delay {
+            animation: float 7s ease-in-out infinite 1s;
+        }
+        
+        /* Shimmer Effect */
+        .shimmer {
             position: relative;
             overflow: hidden;
-            background: var(--bg-cream);
         }
-
-        .hero-bg-pattern {
+        .shimmer::after {
+            content: '';
             position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background-image: 
-                radial-gradient(circle at 20% 50%, rgba(201, 169, 110, 0.03) 0%, transparent 50%),
-                radial-gradient(circle at 80% 20%, rgba(201, 169, 110, 0.03) 0%, transparent 50%),
-                radial-gradient(circle at 50% 80%, rgba(201, 169, 110, 0.02) 0%, transparent 50%);
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            animation: shimmer 3s infinite;
         }
-
-        .hero-content {
-            text-align: center;
-            z-index: 2;
-            padding: 0 20px;
-            max-width: 900px;
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
         }
-
-        .hero-tagline {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.1rem;
-            font-style: italic;
-            letter-spacing: 4px;
-            color: var(--text-muted);
-            margin-bottom: 30px;
-            opacity: 0;
-            animation: fadeInUp 1s ease 0.3s forwards;
+        
+        /* Card Hover Effects */
+        .product-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
         }
-
-        .hero-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(3rem, 8vw, 6.5rem);
-            font-weight: 300;
-            line-height: 1.1;
-            letter-spacing: 8px;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-            opacity: 0;
-            animation: fadeInUp 1s ease 0.5s forwards;
+        .product-card:hover {
+            transform: translateY(-12px);
         }
-
-        .hero-title .dramatic {
-            font-weight: 600;
-            font-style: italic;
-            display: block;
+        .product-card:hover .product-image {
+            transform: scale(1.08);
         }
-
-        .hero-subtitle {
-            font-size: 0.85rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            margin-bottom: 50px;
-            opacity: 0;
-            animation: fadeInUp 1s ease 0.7s forwards;
+        .product-card:hover .product-overlay {
+            opacity: 1;
         }
-
-        .hero-cta {
-            display: inline-flex;
-            gap: 20px;
-            flex-wrap: wrap;
-            justify-content: center;
-            opacity: 0;
-            animation: fadeInUp 1s ease 0.9s forwards;
-        }
-
-        .btn-primary {
-            padding: 16px 45px;
-            background: var(--text-black);
-            color: var(--bg-cream);
-            text-decoration: none;
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            border: 1px solid var(--text-black);
-            transition: var(--transition);
-            cursor: pointer;
-        }
-
-        .btn-primary:hover {
-            background: transparent;
-            color: var(--text-black);
-        }
-
-        .btn-secondary {
-            padding: 16px 45px;
-            background: transparent;
-            color: var(--text-black);
-            text-decoration: none;
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            border: 1px solid var(--text-black);
-            transition: var(--transition);
-            cursor: pointer;
-        }
-
-        .btn-secondary:hover {
-            background: var(--text-black);
-            color: var(--bg-cream);
-        }
-
-        .hero-image-float {
-            position: absolute;
-            opacity: 0.08;
-            z-index: 1;
-        }
-
-        .hero-image-float.img-1 {
-            top: 10%; right: 5%;
-            width: 300px;
-            transform: rotate(15deg);
-        }
-
-        .hero-image-float.img-2 {
-            bottom: 15%; left: 5%;
-            width: 250px;
-            transform: rotate(-10deg);
-        }
-
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* ===== MARQUEE ===== */
-        .marquee-section {
-            background: var(--text-black);
-            color: var(--bg-cream);
-            padding: 18px 0;
+        
+        /* Marquee */
+        .marquee-container {
             overflow: hidden;
             white-space: nowrap;
         }
-
         .marquee-content {
             display: inline-block;
-            animation: marquee 25s linear infinite;
+            animation: marquee 30s linear infinite;
         }
-
-        .marquee-content span {
-            font-size: 0.7rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            margin: 0 40px;
-            opacity: 0.8;
-        }
-
         @keyframes marquee {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
         }
-
-        /* ===== SECTION COMMON ===== */
-        .section { padding: 100px 60px; }
         
-        .section-header {
-            text-align: center;
-            margin-bottom: 70px;
+        /* Text Reveal */
+        .reveal-text {
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
         }
-
-        .section-label {
-            font-size: 0.7rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            margin-bottom: 15px;
+        
+        /* Magnetic Button */
+        .magnetic-btn {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
-
-        .section-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(2rem, 5vw, 3.5rem);
-            font-weight: 300;
-            letter-spacing: 3px;
-            text-transform: uppercase;
+        
+        /* Glass Morphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
         }
-
-        /* ===== CATEGORIES ===== */
-        .categories-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 25px;
-            max-width: 1400px;
-            margin: 0 auto;
+        
+        /* Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #be185d, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
         }
-
+        
+        /* Noise Texture */
+        .noise {
+            position: relative;
+        }
+        .noise::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+        
+        /* Category Card */
         .category-card {
             position: relative;
             overflow: hidden;
-            cursor: pointer;
-            aspect-ratio: 3/4;
+            border-radius: 24px;
         }
-
         .category-card img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-            transition: var(--transition);
-            filter: grayscale(20%);
+            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
         }
-
         .category-card:hover img {
-            transform: scale(1.08);
-            filter: grayscale(0%);
+            transform: scale(1.15);
         }
-
-        .category-overlay {
-            position: absolute;
-            bottom: 0; left: 0; right: 0;
-            padding: 40px 25px 25px;
-            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+        .category-card .category-label {
+            transition: all 0.4s ease;
         }
-
-        .category-name {
-            color: white;
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.4rem;
-            font-weight: 400;
-            letter-spacing: 2px;
-        }
-
-        .category-count {
-            color: rgba(255,255,255,0.7);
-            font-size: 0.7rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-top: 5px;
-        }
-
-        /* ===== PRODUCTS ===== */
-        .products-section { background: var(--bg-warm); }
-        
-        .products-filter {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            margin-bottom: 60px;
-            flex-wrap: wrap;
-        }
-
-        .filter-btn {
-            background: none;
-            border: none;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 0.75rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            cursor: pointer;
-            padding: 8px 0;
-            position: relative;
-            transition: var(--transition);
-        }
-
-        .filter-btn.active, .filter-btn:hover {
-            color: var(--text-black);
-        }
-
-        .filter-btn.active::after {
-            content: '';
-            position: absolute;
-            bottom: 0; left: 0; right: 0;
-            height: 1px;
-            background: var(--text-black);
-        }
-
-        .products-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 35px;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .product-card {
-            background: var(--bg-cream);
-            overflow: hidden;
-            transition: var(--transition);
-            cursor: pointer;
-            position: relative;
-        }
-
-        .product-card:hover {
+        .category-card:hover .category-label {
             transform: translateY(-8px);
-            box-shadow: var(--shadow-medium);
         }
-
-        .product-image-wrap {
-            position: relative;
-            overflow: hidden;
-            aspect-ratio: 1;
-        }
-
-        .product-image-wrap img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-            transition: var(--transition);
-        }
-
-        .product-card:hover .product-image-wrap img {
-            transform: scale(1.05);
-        }
-
-        .product-badge {
-            position: absolute;
-            top: 15px; left: 15px;
-            background: var(--text-black);
-            color: var(--bg-cream);
-            font-size: 0.6rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            padding: 6px 14px;
-        }
-
-        .product-actions {
-            position: absolute;
-            bottom: -60px;
-            left: 0; right: 0;
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            padding: 15px;
-            transition: var(--transition);
-        }
-
-        .product-card:hover .product-actions {
-            bottom: 0;
-        }
-
-        .action-btn {
-            width: 45px; height: 45px;
-            border-radius: 50%;
-            background: var(--bg-cream);
-            border: none;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: var(--transition);
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
-
-        .action-btn:hover {
-            background: var(--text-black);
-            color: var(--bg-cream);
-            transform: scale(1.1);
-        }
-
-        .product-info {
-            padding: 25px;
-        }
-
-        .product-category {
-            font-size: 0.65rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            margin-bottom: 8px;
-        }
-
-        .product-name {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.3rem;
-            font-weight: 500;
-            margin-bottom: 10px;
-            color: var(--text-black);
-        }
-
-        .product-price {
-            font-size: 1rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-        }
-
-        .product-price .original {
-            text-decoration: line-through;
-            color: var(--text-muted);
-            font-weight: 400;
-            margin-left: 10px;
-            font-size: 0.85rem;
-        }
-
-        /* ===== PRODUCT MODAL ===== */
-        .modal-overlay {
-            position: fixed;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(0,0,0,0.6);
-            z-index: 2000;
-            display: none;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            backdrop-filter: blur(10px);
-        }
-
-        .modal-overlay.active { display: flex; }
-
-        .product-modal {
-            background: var(--bg-cream);
-            max-width: 1000px;
-            width: 100%;
-            max-height: 90vh;
-            overflow-y: auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            position: relative;
-            animation: modalIn 0.4s ease;
-        }
-
-        @keyframes modalIn {
-            from { opacity: 0; transform: scale(0.95); }
-            to { opacity: 1; transform: scale(1); }
-        }
-
-        .modal-close {
-            position: absolute;
-            top: 20px; right: 20px;
-            width: 40px; height: 40px;
-            background: var(--bg-cream);
-            border: 1px solid var(--border-light);
-            border-radius: 50%;
-            cursor: pointer;
-            z-index: 10;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.1rem;
-            transition: var(--transition);
-        }
-
-        .modal-close:hover {
-            background: var(--text-black);
-            color: var(--bg-cream);
-        }
-
-        .modal-image {
-            position: relative;
-            overflow: hidden;
-        }
-
-        .modal-image img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-        }
-
-        .modal-details {
-            padding: 50px;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .modal-category {
-            font-size: 0.7rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            margin-bottom: 10px;
-        }
-
-        .modal-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2.2rem;
-            font-weight: 400;
-            margin-bottom: 15px;
-        }
-
-        .modal-price {
-            font-size: 1.4rem;
-            font-weight: 600;
-            margin-bottom: 25px;
-        }
-
-        .modal-description {
-            font-size: 0.9rem;
-            line-height: 1.8;
-            color: var(--text-muted);
-            margin-bottom: 30px;
-        }
-
-        .modal-features {
-            margin-bottom: 30px;
-        }
-
-        .modal-features li {
-            list-style: none;
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            padding: 5px 0;
-            padding-left: 20px;
-            position: relative;
-        }
-
-        .modal-features li::before {
-            content: '✦';
-            position: absolute;
-            left: 0;
-            color: var(--accent-gold);
-        }
-
-        .modal-buttons {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            margin-top: auto;
-        }
-
-        .btn-whatsapp {
-            padding: 16px;
-            background: #25D366;
-            color: white;
-            text-decoration: none;
-            text-align: center;
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            transition: var(--transition);
-            border: none;
-            cursor: pointer;
-        }
-
-        .btn-whatsapp:hover {
-            background: #128C7E;
-            transform: translateY(-2px);
-        }
-
-        .btn-instagram {
-            padding: 16px;
-            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
-            color: white;
-            text-decoration: none;
-            text-align: center;
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            transition: var(--transition);
-            border: none;
-            cursor: pointer;
-        }
-
-        .btn-instagram:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(220, 39, 67, 0.3);
-        }
-
-        .btn-add-cart {
-            padding: 16px;
-            background: var(--text-black);
-            color: var(--bg-cream);
-            text-align: center;
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            border: 1px solid var(--text-black);
-            cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-        }
-
-        .btn-add-cart:hover {
-            background: transparent;
-            color: var(--text-black);
-        }
-
-        /* ===== GALLERY ===== */
-        .gallery-section { background: var(--bg-cream); }
         
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            grid-auto-rows: 300px;
-            gap: 8px;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .gallery-item {
-            position: relative;
-            overflow: hidden;
-            cursor: pointer;
-        }
-
-        .gallery-item img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-            transition: var(--transition);
-        }
-
-        .gallery-item:hover img {
-            transform: scale(1.1);
-        }
-
-        .gallery-item.tall { grid-row: span 2; }
-        .gallery-item.wide { grid-column: span 2; }
-
-        .gallery-overlay {
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(0,0,0,0.4);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            transition: var(--transition);
-        }
-
-        .gallery-item:hover .gallery-overlay {
-            opacity: 1;
-        }
-
-        .gallery-overlay i {
-            color: white;
-            font-size: 2rem;
-        }
-
-        /* ===== ABOUT ===== */
-        .about-section {
-            background: var(--text-black);
-            color: var(--bg-cream);
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            min-height: 600px;
-        }
-
-        .about-image {
-            position: relative;
-            overflow: hidden;
-        }
-
-        .about-image img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-            filter: grayscale(30%);
-        }
-
-        .about-content {
-            padding: 80px 60px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .about-label {
-            font-size: 0.7rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            opacity: 0.6;
-            margin-bottom: 20px;
-        }
-
-        .about-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(2rem, 4vw, 3rem);
-            font-weight: 300;
-            margin-bottom: 30px;
-            line-height: 1.2;
-        }
-
-        .about-text {
-            font-size: 0.9rem;
-            line-height: 2;
-            opacity: 0.8;
-            margin-bottom: 40px;
-        }
-
-        .about-stats {
-            display: flex;
-            gap: 50px;
-        }
-
-        .stat-item h3 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2.5rem;
-            font-weight: 300;
-        }
-
-        .stat-item p {
-            font-size: 0.7rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            opacity: 0.6;
-            margin-top: 5px;
-        }
-
-        /* ===== TESTIMONIALS ===== */
-        .testimonials-section { background: var(--bg-warm); }
-        
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
+        /* Testimonial Card */
         .testimonial-card {
-            background: var(--bg-cream);
-            padding: 40px;
-            text-align: center;
-            transition: var(--transition);
+            transition: all 0.4s ease;
         }
-
         .testimonial-card:hover {
-            transform: translateY(-5px);
-            box-shadow: var(--shadow-soft);
+            transform: scale(1.02);
         }
-
-        .testimonial-stars {
-            color: var(--accent-gold);
-            font-size: 0.9rem;
-            margin-bottom: 20px;
-            letter-spacing: 3px;
-        }
-
-        .testimonial-text {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.1rem;
-            font-style: italic;
-            line-height: 1.8;
-            margin-bottom: 25px;
-            color: var(--text-dark);
-        }
-
-        .testimonial-author {
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        .testimonial-location {
-            font-size: 0.7rem;
-            color: var(--text-muted);
-            margin-top: 5px;
-        }
-
-        /* ===== CART SIDEBAR ===== */
-        .cart-sidebar {
-            position: fixed;
-            top: 0; right: -450px;
-            width: 450px;
-            max-width: 100%;
-            height: 100vh;
-            background: var(--bg-cream);
-            z-index: 2000;
-            transition: var(--transition);
-            box-shadow: -10px 0 40px rgba(0,0,0,0.1);
-            display: flex;
-            flex-direction: column;
-        }
-
-        .cart-sidebar.open { right: 0; }
-
-        .cart-header {
-            padding: 30px;
-            border-bottom: 1px solid var(--border-light);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .cart-header h3 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            letter-spacing: 2px;
-        }
-
-        .cart-close {
-            background: none;
-            border: none;
-            font-size: 1.3rem;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .cart-close:hover { transform: rotate(90deg); }
-
-        .cart-items {
-            flex: 1;
-            overflow-y: auto;
-            padding: 20px 30px;
-        }
-
-        .cart-item {
-            display: flex;
-            gap: 20px;
-            padding: 20px 0;
-            border-bottom: 1px solid var(--border-light);
-        }
-
-        .cart-item img {
-            width: 80px; height: 80px;
-            object-fit: cover;
-        }
-
-        .cart-item-details {
-            flex: 1;
-        }
-
-        .cart-item-name {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.1rem;
-            margin-bottom: 5px;
-        }
-
-        .cart-item-price {
-            font-size: 0.9rem;
-            font-weight: 600;
-        }
-
-        .cart-item-remove {
-            background: none;
-            border: none;
-            color: var(--text-muted);
-            cursor: pointer;
-            font-size: 0.8rem;
-            margin-top: 8px;
-            transition: var(--transition);
-        }
-
-        .cart-item-remove:hover { color: #dc3545; }
-
-        .cart-footer {
-            padding: 30px;
-            border-top: 1px solid var(--border-light);
-            background: var(--bg-warm);
-        }
-
-        .cart-total {
-            display: flex;
-            justify-content: space-between;
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-bottom: 20px;
-        }
-
-        .cart-checkout {
-            width: 100%;
-            padding: 18px;
-            background: var(--text-black);
-            color: var(--bg-cream);
-            border: none;
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            cursor: pointer;
-            transition: var(--transition);
-            margin-bottom: 10px;
-        }
-
-        .cart-checkout:hover {
-            background: var(--accent-gold);
-        }
-
-        .cart-whatsapp {
-            width: 100%;
-            padding: 14px;
-            background: #25D366;
-            color: white;
-            border: none;
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-        }
-
-        .cart-whatsapp:hover { background: #128C7E; }
-
-        .cart-empty {
-            text-align: center;
-            padding: 60px 20px;
-            color: var(--text-muted);
-        }
-
-        .cart-empty i {
-            font-size: 3rem;
-            margin-bottom: 20px;
-            opacity: 0.3;
-        }
-
-        /* ===== CHECKOUT MODAL ===== */
-        .checkout-modal {
-            background: var(--bg-cream);
-            max-width: 600px;
-            width: 100%;
-            max-height: 90vh;
-            overflow-y: auto;
-            padding: 50px;
-            position: relative;
-            animation: modalIn 0.4s ease;
-        }
-
-        .checkout-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2rem;
-            margin-bottom: 30px;
-            text-align: center;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group label {
-            display: block;
-            font-size: 0.7rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 8px;
-            color: var(--text-muted);
-        }
-
-        .form-group input,
-        .form-group textarea,
-        .form-group select {
-            width: 100%;
-            padding: 14px;
-            border: 1px solid var(--border-light);
-            background: transparent;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 0.9rem;
-            transition: var(--transition);
-        }
-
-        .form-group input:focus,
-        .form-group textarea:focus,
-        .form-group select:focus {
-            outline: none;
-            border-color: var(--text-black);
-        }
-
-        .form-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-        }
-
-        .payment-methods {
-            display: flex;
-            gap: 15px;
-            margin-bottom: 30px;
-        }
-
-        .payment-method {
-            flex: 1;
-            padding: 20px;
-            border: 1px solid var(--border-light);
-            text-align: center;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .payment-method:hover,
-        .payment-method.active {
-            border-color: var(--text-black);
-            background: var(--bg-warm);
-        }
-
-        .payment-method i {
-            font-size: 1.5rem;
-            margin-bottom: 10px;
-            display: block;
-        }
-
-        .payment-method span {
-            font-size: 0.7rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
-
-        /* ===== FOOTER ===== */
-        .footer {
-            background: var(--text-black);
-            color: var(--bg-cream);
-            padding: 80px 60px 40px;
-        }
-
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
-            gap: 60px;
-            max-width: 1400px;
-            margin: 0 auto 60px;
-        }
-
-        .footer-brand .logo-text {
-            color: var(--bg-cream);
-            margin-bottom: 20px;
-            display: block;
-        }
-
-        .footer-brand p {
-            font-size: 0.85rem;
-            line-height: 1.8;
-            opacity: 0.7;
-            margin-bottom: 25px;
-        }
-
-        .footer-social {
-            display: flex;
-            gap: 15px;
-        }
-
-        .footer-social a {
-            width: 40px; height: 40px;
-            border: 1px solid rgba(251,246,240,0.2);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--bg-cream);
-            text-decoration: none;
-            transition: var(--transition);
-        }
-
-        .footer-social a:hover {
-            background: var(--bg-cream);
-            color: var(--text-black);
-        }
-
-        .footer-col h4 {
-            font-size: 0.75rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 25px;
-            font-weight: 600;
-        }
-
-        .footer-col a {
-            display: block;
-            color: rgba(251,246,240,0.6);
-            text-decoration: none;
-            font-size: 0.85rem;
-            margin-bottom: 12px;
-            transition: var(--transition);
-        }
-
-        .footer-col a:hover {
-            color: var(--bg-cream);
-            padding-left: 5px;
-        }
-
-        .footer-bottom {
-            border-top: 1px solid rgba(251,246,240,0.1);
-            padding-top: 30px;
-            text-align: center;
-            font-size: 0.75rem;
-            opacity: 0.5;
-            letter-spacing: 1px;
-        }
-
-        /* ===== FLOATING WHATSAPP ===== */
-        .floating-whatsapp {
-            position: fixed;
-            bottom: 30px; right: 30px;
-            z-index: 999;
-        }
-
-        .floating-whatsapp a {
-            width: 60px; height: 60px;
-            background: #25D366;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.8rem;
-            text-decoration: none;
-            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
-            transition: var(--transition);
-            position: relative;
-        }
-
-        .floating-whatsapp a:hover {
-            transform: scale(1.1) rotate(10deg);
-            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.5);
-        }
-
-        .floating-whatsapp .pulse {
-            position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            border-radius: 50%;
-            background: #25D366;
-            animation: pulse 2s infinite;
-            z-index: -1;
-        }
-
-        @keyframes pulse {
-            0% { transform: scale(1); opacity: 0.6; }
-            100% { transform: scale(1.6); opacity: 0; }
-        }
-
-        .floating-whatsapp-tooltip {
-            position: absolute;
-            right: 75px;
-            top: 50%;
-            transform: translateY(-50%);
-            background: var(--text-black);
-            color: white;
-            padding: 8px 16px;
-            font-size: 0.7rem;
-            letter-spacing: 1px;
-            white-space: nowrap;
-            opacity: 0;
-            transition: var(--transition);
-            pointer-events: none;
-        }
-
-        .floating-whatsapp a:hover .floating-whatsapp-tooltip {
-            opacity: 1;
-            right: 80px;
-        }
-
-        /* ===== MOBILE MENU ===== */
-        .mobile-menu-btn {
-            display: none;
-            background: none;
-            border: none;
-            font-size: 1.3rem;
-            cursor: pointer;
-        }
-
-        .mobile-menu {
-            position: fixed;
-            top: 0; right: -100%;
-            width: 100%; height: 100vh;
-            background: var(--bg-cream);
-            z-index: 1500;
-            padding: 80px 40px;
-            transition: var(--transition);
-        }
-
-        .mobile-menu.open { right: 0; }
-
-        .mobile-menu-close {
-            position: absolute;
-            top: 25px; right: 25px;
-            background: none;
-            border: none;
-            font-size: 1.5rem;
-            cursor: pointer;
-        }
-
-        .mobile-menu-links {
-            list-style: none;
-        }
-
-        .mobile-menu-links li {
-            margin-bottom: 30px;
-        }
-
-        .mobile-menu-links a {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.8rem;
-            text-decoration: none;
-            color: var(--text-black);
-            letter-spacing: 2px;
-        }
-
-        /* ===== RESPONSIVE ===== */
-        @media (max-width: 1024px) {
-            .categories-grid { grid-template-columns: repeat(2, 1fr); }
-            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
-            .about-section { grid-template-columns: 1fr; }
-            .testimonials-grid { grid-template-columns: 1fr; }
-            .footer-grid { grid-template-columns: 1fr 1fr; }
-            .product-modal { grid-template-columns: 1fr; }
-        }
-
-        @media (max-width: 768px) {
-            .navbar { padding: 15px 25px; }
-            .nav-links { display: none; }
-            .mobile-menu-btn { display: block; }
-            .section { padding: 60px 25px; }
-            .categories-grid { grid-template-columns: 1fr 1fr; }
-            .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
-            .gallery-item.tall { grid-row: span 1; }
-            .gallery-item.wide { grid-column: span 1; }
-            .about-content { padding: 50px 30px; }
-            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
-            .footer { padding: 60px 30px 30px; }
-            .cart-sidebar { width: 100%; }
-            .form-row { grid-template-columns: 1fr; }
-            .hero-cta { flex-direction: column; align-items: center; }
-        }
-
-        /* ===== SCROLL REVEAL ===== */
-        .reveal {
+        
+        /* Stagger Animation Classes */
+        .stagger-item {
             opacity: 0;
             transform: translateY(40px);
-            transition: all 0.8s ease;
         }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
+        
+        /* WhatsApp Float */
+        .whatsapp-float {
+            animation: pulse-glow 2s ease-in-out infinite;
         }
-
-        /* ===== TOAST ===== */
-        .toast {
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+        }
+        
+        /* Custom Cursor */
+        .custom-cursor {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #be185d;
+            border-radius: 50%;
             position: fixed;
-            bottom: 100px;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: var(--text-black);
-            color: var(--bg-cream);
-            padding: 16px 35px;
-            font-size: 0.85rem;
-            letter-spacing: 1px;
-            z-index: 3000;
-            opacity: 0;
-            transition: all 0.4s ease;
-            white-space: nowrap;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.15s ease, opacity 0.15s ease;
+            mix-blend-mode: difference;
         }
-
-        .toast.show {
-            opacity: 1;
-            transform: translateX(-50%) translateY(0);
+        
+        /* Loader */
+        .loader {
+            position: fixed;
+            inset: 0;
+            background: #faf8f5;
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+        .loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        /* DaisyUI-inspired Components */
+        .btn-primary {
+            @apply px-8 py-4 bg-brand-600 text-white font-semibold rounded-full 
+                   hover:bg-brand-700 transition-all duration-300 
+                   hover:shadow-lg hover:shadow-brand-500/30 
+                   active:scale-95;
+        }
+        .btn-outline {
+            @apply px-8 py-4 border-2 border-brand-600 text-brand-600 font-semibold rounded-full 
+                   hover:bg-brand-600 hover:text-white transition-all duration-300;
+        }
+        
+        /* Input Styles */
+        .input-field {
+            @apply w-full px-6 py-4 bg-white/80 border border-gray-200 rounded-2xl 
+                   focus:outline-none focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 
+                   transition-all duration-300 placeholder-gray-400;
+        }
+        
+        /* Badge */
+        .badge {
+            @apply inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-medium;
+        }
+        
+        /* Section Divider */
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #be185d, transparent);
         }
     </style>
 </head>
-<body>
+<body class="bg-cream text-charcoal antialiased">
 
-    <!-- NAVIGATION -->
-    <nav class="navbar" id="navbar">
-        <a href="#" class="logo-text">Drama <span>On The Go</span></a>
-        
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#products">Shop</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#testimonials">Reviews</a></li>
-        </ul>
-        
-        <div class="nav-icons">
-            <button onclick="toggleCart()">
-                <i class="fas fa-shopping-bag"></i>
-                <span class="cart-count" id="cartCount">0</span>
-            </button>
-            <a href="https://www.instagram.com/dramaonthego.in" target="_blank"><i class="fab fa-instagram"></i></a>
-            <button class="mobile-menu-btn" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+    <!-- Page Loader -->
+    <div class="loader" id="loader">
+        <div class="text-center">
+            <div class="font-script text-5xl md:text-7xl text-brand-600 mb-4 animate-pulse">Aswini</div>
+            <div class="text-sm text-gray-500 tracking-widest uppercase">Customized Gifts</div>
         </div>
+    </div>
+
+    <!-- Custom Cursor (Desktop) -->
+    <div class="custom-cursor hidden lg:block" id="cursor"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 lg:h-24">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white font-bold text-xl shadow-lg group-hover:shadow-brand-500/40 transition-shadow">
+                        A
+                    </div>
+                    <div class="hidden sm:block">
+                        <div class="font-script text-2xl text-brand-700 leading-none">Aswini</div>
+                        <div class="text-[10px] tracking-[0.3em] text-gray-500 uppercase">Customized Gifts</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="#home" class="text-sm font-medium text-gray-700 hover:text-brand-600 transition-colors relative group">
+                        Home
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-600 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#categories" class="text-sm font-medium text-gray-700 hover:text-brand-600 transition-colors relative group">
+                        Categories
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-600 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#products" class="text-sm font-medium text-gray-700 hover:text-brand-600 transition-colors relative group">
+                        Products
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-600 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#testimonials" class="text-sm font-medium text-gray-700 hover:text-brand-600 transition-colors relative group">
+                        Reviews
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-600 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#contact" class="text-sm font-medium text-gray-700 hover:text-brand-600 transition-colors relative group">
+                        Contact
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-600 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                </div>
+
+                <!-- Actions -->
+                <div class="flex items-center gap-4">
+                    <button id="searchBtn" class="p-2.5 rounded-full hover:bg-brand-50 transition-colors">
+                        <i data-lucide="search" class="w-5 h-5 text-gray-700"></i>
+                    </button>
+                    <button id="cartBtn" class="p-2.5 rounded-full hover:bg-brand-50 transition-colors relative">
+                        <i data-lucide="shopping-bag" class="w-5 h-5 text-gray-700"></i>
+                        <span class="absolute -top-1 -right-1 w-5 h-5 bg-brand-600 text-white text-[10px] font-bold rounded-full flex items-center justify-center">3</span>
+                    </button>
+                    <button id="menuBtn" class="lg:hidden p-2.5 rounded-full hover:bg-brand-50 transition-colors">
+                        <i data-lucide="menu" class="w-5 h-5 text-gray-700"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Glass effect on scroll -->
+        <div id="navGlass" class="absolute inset-0 -z-10 opacity-0 transition-opacity duration-300 glass"></div>
     </nav>
 
-    <!-- MOBILE MENU -->
-    <div class="mobile-menu" id="mobileMenu">
-        <button class="mobile-menu-close" onclick="toggleMobileMenu()"><i class="fas fa-times"></i></button>
-        <ul class="mobile-menu-links">
-            <li><a href="#home" onclick="toggleMobileMenu()">Home</a></li>
-            <li><a href="#products" onclick="toggleMobileMenu()">Shop</a></li>
-            <li><a href="#gallery" onclick="toggleMobileMenu()">Gallery</a></li>
-            <li><a href="#about" onclick="toggleMobileMenu()">About</a></li>
-            <li><a href="#testimonials" onclick="toggleMobileMenu()">Reviews</a></li>
-        </ul>
-    </div>
-
-    <!-- HERO -->
-    <section class="hero" id="home">
-        <div class="hero-bg-pattern"></div>
-        
-        <div class="hero-content">
-            <p class="hero-tagline">Statement Jewelry for the Nakhra in You</p>
-            <h1 class="hero-title">
-                Drama<br>
-                <span class="dramatic">On The Go</span>
-            </h1>
-            <p class="hero-subtitle">By Ridhima Bhatia &mdash; Shipping PAN India</p>
-            <div class="hero-cta">
-                <a href="#products" class="btn-primary">Explore Collection</a>
-                <a href="https://wa.me/917521900880?text=Hi%20Drama%20On%20The%20Go!%20I%20want%20to%20place%20an%20order%20%F0%9F%92%8E" class="btn-secondary" target="_blank">DM to Order</a>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="fixed inset-0 z-40 bg-cream transform translate-x-full transition-transform duration-500 lg:hidden">
+        <div class="p-8 pt-24">
+            <div class="flex flex-col gap-6">
+                <a href="#home" class="text-2xl font-serif text-charcoal hover:text-brand-600 transition-colors mobile-link">Home</a>
+                <a href="#categories" class="text-2xl font-serif text-charcoal hover:text-brand-600 transition-colors mobile-link">Categories</a>
+                <a href="#products" class="text-2xl font-serif text-charcoal hover:text-brand-600 transition-colors mobile-link">Products</a>
+                <a href="#testimonials" class="text-2xl font-serif text-charcoal hover:text-brand-600 transition-colors mobile-link">Reviews</a>
+                <a href="#contact" class="text-2xl font-serif text-charcoal hover:text-brand-600 transition-colors mobile-link">Contact</a>
             </div>
-        </div>
-    </section>
-
-    <!-- MARQUEE -->
-    <div class="marquee-section">
-        <div class="marquee-content">
-            <span>Free Shipping on Orders Above ₹999</span>
-            <span>&#10022;</span>
-            <span>Handcrafted with Love</span>
-            <span>&#10022;</span>
-            <span>300+ Happy Cuties</span>
-            <span>&#10022;</span>
-            <span>PAN India Delivery</span>
-            <span>&#10022;</span>
-            <span>Statement Jewelry for the Nakhra in You</span>
-            <span>&#10022;</span>
-            <span>Free Shipping on Orders Above ₹999</span>
-            <span>&#10022;</span>
-            <span>Handcrafted with Love</span>
-            <span>&#10022;</span>
-            <span>300+ Happy Cuties</span>
-            <span>&#10022;</span>
-            <span>PAN India Delivery</span>
-            <span>&#10022;</span>
+            <div class="mt-12 pt-8 border-t border-gray-200">
+                <p class="text-sm text-gray-500 mb-4">Follow us</p>
+                <div class="flex gap-4">
+                    <a href="https://www.instagram.com/customizedgifts_byaswini" target="_blank" class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 hover:bg-brand-600 hover:text-white transition-all">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 hover:bg-brand-600 hover:text-white transition-all">
+                        <i data-lucide="facebook" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 hover:bg-brand-600 hover:text-white transition-all">
+                        <i data-lucide="twitter" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
         </div>
     </div>
 
-    <!-- CATEGORIES -->
-    <section class="section" id="categories">
-        <div class="section-header reveal">
-            <p class="section-label">Browse By</p>
-            <h2 class="section-title">Categories</h2>
+    <!-- Search Modal -->
+    <div id="searchModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="max-w-2xl mx-auto mt-32 px-4">
+            <div class="bg-white rounded-3xl p-2 shadow-2xl transform scale-95 transition-transform duration-300" id="searchBox">
+                <div class="flex items-center gap-4 px-6 py-4">
+                    <i data-lucide="search" class="w-6 h-6 text-gray-400"></i>
+                    <input type="text" placeholder="Search for gifts, occasions, products..." class="flex-1 text-lg outline-none placeholder-gray-400" id="searchInput">
+                    <button id="closeSearch" class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+                        <i data-lucide="x" class="w-5 h-5 text-gray-500"></i>
+                    </button>
+                </div>
+                <div class="px-6 pb-6">
+                    <p class="text-xs text-gray-400 uppercase tracking-wider mb-3">Popular Searches</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-4 py-2 bg-gray-50 rounded-full text-sm text-gray-600 hover:bg-brand-50 hover:text-brand-600 cursor-pointer transition-colors">Birthday Gifts</span>
+                        <span class="px-4 py-2 bg-gray-50 rounded-full text-sm text-gray-600 hover:bg-brand-50 hover:text-brand-600 cursor-pointer transition-colors">Anniversary</span>
+                        <span class="px-4 py-2 bg-gray-50 rounded-full text-sm text-gray-600 hover:bg-brand-50 hover:text-brand-600 cursor-pointer transition-colors">Photo Frames</span>
+                        <span class="px-4 py-2 bg-gray-50 rounded-full text-sm text-gray-600 hover:bg-brand-50 hover:text-brand-600 cursor-pointer transition-colors">Couple Gifts</span>
+                        <span class="px-4 py-2 bg-gray-50 rounded-full text-sm text-gray-600 hover:bg-brand-50 hover:text-brand-600 cursor-pointer transition-colors">Custom Mugs</span>
+                    </div>
+                </div>
+            </div>
         </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center overflow-hidden hero-mesh noise pt-20">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-brand-200/30 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-gold-200/20 rounded-full blur-3xl animate-float-delay"></div>
         
-        <div class="categories-grid">
-            <div class="category-card reveal" onclick="filterProducts('earrings')">
-                <img src="https://kimi-web-img.moonshot.cn/img/m.media-amazon.com/013b5b2b61f9cbe716b28c3ec985140e371b00b8.jpg" alt="Earrings">
-                <div class="category-overlay">
-                    <h3 class="category-name">Earrings</h3>
-                    <p class="category-count">12 Products</p>
+        <!-- Floating Shapes -->
+        <div class="absolute top-1/4 right-1/4 w-4 h-4 bg-brand-400 rounded-full animate-float opacity-60"></div>
+        <div class="absolute bottom-1/3 left-1/4 w-3 h-3 bg-gold-400 rounded-full animate-float-delay opacity-60"></div>
+        <div class="absolute top-1/2 right-1/3 w-2 h-2 bg-brand-300 rounded-full animate-float opacity-40"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <!-- Text Content -->
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-brand-100 mb-6 hero-badge opacity-0">
+                        <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                        <span class="text-sm font-medium text-brand-700">1700+ Happy Customers</span>
+                    </div>
+                    
+                    <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-8xl leading-[0.95] mb-6 hero-title">
+                        <span class="block text-charcoal">Make Every</span>
+                        <span class="block gradient-text italic">Moment</span>
+                        <span class="block text-charcoal">Special</span>
+                    </h1>
+                    
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg mx-auto lg:mx-0 hero-desc opacity-0">
+                        One stop destination for all your gifting needs. Handcrafted personalized gifts that speak your heart. Shipping all over India.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start hero-buttons opacity-0">
+                        <a href="#products" class="btn-primary inline-flex items-center justify-center gap-2 magnetic-btn">
+                            <span>Explore Collection</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/919876543210?text=Hi%20Aswini!%20I'm%20interested%20in%20customized%20gifts." target="_blank" class="btn-outline inline-flex items-center justify-center gap-2 magnetic-btn">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Chat on WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="mt-12 flex flex-wrap items-center justify-center lg:justify-start gap-6 hero-trust opacity-0">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="truck" class="w-5 h-5 text-brand-600"></i>
+                            <span class="text-sm text-gray-600">All India Shipping</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="heart" class="w-5 h-5 text-brand-600"></i>
+                            <span class="text-sm text-gray-600">Handcrafted with Love</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-brand-600"></i>
+                            <span class="text-sm text-gray-600">Premium Quality</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="relative hero-image opacity-0">
+                    <div class="relative aspect-[4/5] max-w-md mx-auto lg:max-w-none">
+                        <!-- Main Image Frame -->
+                        <div class="absolute inset-0 bg-gradient-to-br from-brand-100 to-gold-100 rounded-[3rem] transform rotate-3"></div>
+                        <div class="absolute inset-0 bg-gradient-to-br from-brand-50 to-gold-50 rounded-[3rem] transform -rotate-2"></div>
+                        <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white">
+                            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=800&q=80" 
+                                 alt="Customized Gift Box" 
+                                 class="w-full h-full object-cover">
+                            
+                            <!-- Floating Card -->
+                            <div class="absolute bottom-6 left-6 right-6 glass rounded-2xl p-4 shadow-lg">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center">
+                                        <i data-lucide="gift" class="w-6 h-6 text-brand-600"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-charcoal">Custom Gift Box</p>
+                                        <p class="text-sm text-gray-500">Starting from ₹499</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Stats -->
+                        <div class="absolute -top-4 -right-4 bg-white rounded-2xl p-4 shadow-xl animate-float">
+                            <div class="text-2xl font-bold text-brand-600">1700+</div>
+                            <div class="text-xs text-gray-500">Happy Customers</div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="category-card reveal" onclick="filterProducts('necklace')">
-                <img src="https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/0f18d84bca0f6555d5c7324e5915ef0795c0de9c.jpg" alt="Necklaces">
-                <div class="category-overlay">
-                    <h3 class="category-name">Necklaces</h3>
-                    <p class="category-count">8 Products</p>
-                </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-60">
+            <span class="text-xs tracking-widest uppercase text-gray-500">Scroll</span>
+            <div class="w-6 h-10 border-2 border-gray-300 rounded-full flex justify-center pt-2">
+                <div class="w-1.5 h-3 bg-brand-600 rounded-full animate-bounce"></div>
             </div>
-            <div class="category-card reveal" onclick="filterProducts('ring')">
-                <img src="https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/16174c5f9982384453931a6822bbf6a936780e2f.jpg" alt="Rings">
-                <div class="category-overlay">
-                    <h3 class="category-name">Rings</h3>
-                    <p class="category-count">6 Products</p>
-                </div>
+        </div>
+    </section>
+
+    <!-- Marquee Strip -->
+    <div class="bg-brand-600 py-4 overflow-hidden">
+        <div class="marquee-container">
+            <div class="marquee-content text-white font-medium text-sm tracking-wider">
+                <span class="mx-8">✦ CUSTOMIZED GIFTS</span>
+                <span class="mx-8">✦ SHIPPING ALL OVER INDIA</span>
+                <span class="mx-8">✦ 1700+ HAPPY CUSTOMERS</span>
+                <span class="mx-8">✦ HANDCRAFTED WITH LOVE</span>
+                <span class="mx-8">✦ PREMIUM QUALITY</span>
+                <span class="mx-8">✦ CUSTOMIZED GIFTS</span>
+                <span class="mx-8">✦ SHIPPING ALL OVER INDIA</span>
+                <span class="mx-8">✦ 1700+ HAPPY CUSTOMERS</span>
+                <span class="mx-8">✦ HANDCRAFTED WITH LOVE</span>
+                <span class="mx-8">✦ PREMIUM QUALITY</span>
+                <span class="mx-8">✦ CUSTOMIZED GIFTS</span>
+                <span class="mx-8">✦ SHIPPING ALL OVER INDIA</span>
+                <span class="mx-8">✦ 1700+ HAPPY CUSTOMERS</span>
+                <span class="mx-8">✦ HANDCRAFTED WITH LOVE</span>
+                <span class="mx-8">✦ PREMIUM QUALITY</span>
             </div>
-            <div class="category-card reveal" onclick="filterProducts('all')">
-                <img src="https://kimi-web-img.moonshot.cn/img/highondrama.com/b444acf0323029d72a99c0d6cbd3884a2e26b45a.png" alt="All">
-                <div class="category-overlay">
-                    <h3 class="category-name">View All</h3>
-                    <p class="category-count">30+ Products</p>
+        </div>
+    </div>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-24 lg:py-32 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 stagger-item">
+                <span class="badge bg-brand-50 text-brand-700 mb-4">Browse Collection</span>
+                <h2 class="font-serif text-4xl lg:text-5xl text-charcoal mb-4">Shop by Category</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">Find the perfect gift for every occasion. From birthdays to anniversaries, we've got you covered.</p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
+                <!-- Category 1 -->
+                <div class="category-card aspect-[3/4] cursor-pointer stagger-item group">
+                    <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600&q=80" 
+                         alt="Birthday Gifts" 
+                         class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                    <div class="category-label absolute bottom-6 left-6 right-6">
+                        <h3 class="text-white font-serif text-xl lg:text-2xl">Birthday</h3>
+                        <p class="text-white/70 text-sm mt-1">120+ Products</p>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="category-card aspect-[3/4] cursor-pointer stagger-item group lg:mt-12">
+                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=600&q=80" 
+                         alt="Anniversary Gifts" 
+                         class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                    <div class="category-label absolute bottom-6 left-6 right-6">
+                        <h3 class="text-white font-serif text-xl lg:text-2xl">Anniversary</h3>
+                        <p class="text-white/70 text-sm mt-1">85+ Products</p>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="category-card aspect-[3/4] cursor-pointer stagger-item group">
+                    <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&q=80" 
+                         alt="Couple Gifts" 
+                         class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                    <div class="category-label absolute bottom-6 left-6 right-6">
+                        <h3 class="text-white font-serif text-xl lg:text-2xl">Couple</h3>
+                        <p class="text-white/70 text-sm mt-1">95+ Products</p>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="category-card aspect-[3/4] cursor-pointer stagger-item group lg:mt-12">
+                    <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=600&q=80" 
+                         alt="Corporate Gifts" 
+                         class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                    <div class="category-label absolute bottom-6 left-6 right-6">
+                        <h3 class="text-white font-serif text-xl lg:text-2xl">Corporate</h3>
+                        <p class="text-white/70 text-sm mt-1">60+ Products</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- PRODUCTS -->
-    <section class="section products-section" id="products">
-        <div class="section-header reveal">
-            <p class="section-label">Curated Collection</p>
-            <h2 class="section-title">Our Products</h2>
-        </div>
+    <!-- Featured Products -->
+    <section id="products" class="py-24 lg:py-32 bg-white relative">
+        <div class="absolute top-0 left-0 right-0 section-divider"></div>
         
-        <div class="products-filter reveal">
-            <button class="filter-btn active" onclick="filterProducts('all')">All</button>
-            <button class="filter-btn" onclick="filterProducts('earrings')">Earrings</button>
-            <button class="filter-btn" onclick="filterProducts('necklace')">Necklaces</button>
-            <button class="filter-btn" onclick="filterProducts('ring')">Rings</button>
-            <button class="filter-btn" onclick="filterProducts('bracelet')">Bracelets</button>
-            <button class="filter-btn" onclick="filterProducts('maangtikka')">Maang Tikka</button>
-        </div>
-        
-        <div class="products-grid" id="productsGrid">
-            <!-- Products injected via JS -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between mb-16 stagger-item">
+                <div>
+                    <span class="badge bg-gold-50 text-gold-700 mb-4">Best Sellers</span>
+                    <h2 class="font-serif text-4xl lg:text-5xl text-charcoal mb-4">Featured Products</h2>
+                    <p class="text-gray-500 max-w-lg">Our most loved customized gifts, handcrafted with attention to every detail.</p>
+                </div>
+                <a href="#" class="mt-6 lg:mt-0 inline-flex items-center gap-2 text-brand-600 font-medium hover:gap-3 transition-all">
+                    View All Products
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Product 1 -->
+                <div class="product-card group stagger-item">
+                    <div class="relative aspect-[4/5] rounded-3xl overflow-hidden bg-gray-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600&q=80" 
+                             alt="Custom Photo Frame" 
+                             class="product-image w-full h-full object-cover transition-transform duration-700">
+                        <div class="product-overlay absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 flex items-center justify-center gap-3">
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="eye" class="w-5 h-5"></i>
+                            </button>
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="badge bg-brand-600 text-white text-xs">Best Seller</span>
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="font-medium text-charcoal group-hover:text-brand-600 transition-colors">Custom Photo Frame</h3>
+                        <p class="text-sm text-gray-500 mt-1">Wooden Frame with LED</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="text-lg font-bold text-brand-600">₹899</span>
+                            <span class="text-sm text-gray-400 line-through">₹1,299</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card group stagger-item">
+                    <div class="relative aspect-[4/5] rounded-3xl overflow-hidden bg-gray-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1577937927133-66ef06acdf18?w=600&q=80" 
+                             alt="Personalized Mug" 
+                             class="product-image w-full h-full object-cover transition-transform duration-700">
+                        <div class="product-overlay absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 flex items-center justify-center gap-3">
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="eye" class="w-5 h-5"></i>
+                            </button>
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="font-medium text-charcoal group-hover:text-brand-600 transition-colors">Personalized Magic Mug</h3>
+                        <p class="text-sm text-gray-500 mt-1">Color Changing Mug</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="text-lg font-bold text-brand-600">₹499</span>
+                            <span class="text-sm text-gray-400 line-through">₹699</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card group stagger-item">
+                    <div class="relative aspect-[4/5] rounded-3xl overflow-hidden bg-gray-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=600&q=80" 
+                             alt="Customized Cushion" 
+                             class="product-image w-full h-full object-cover transition-transform duration-700">
+                        <div class="product-overlay absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 flex items-center justify-center gap-3">
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="eye" class="w-5 h-5"></i>
+                            </button>
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="badge bg-gold-500 text-white text-xs">New</span>
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="font-medium text-charcoal group-hover:text-brand-600 transition-colors">Photo Cushion</h3>
+                        <p class="text-sm text-gray-500 mt-1">Soft Velvet Print</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="text-lg font-bold text-brand-600">₹649</span>
+                            <span class="text-sm text-gray-400 line-through">₹899</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card group stagger-item">
+                    <div class="relative aspect-[4/5] rounded-3xl overflow-hidden bg-gray-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=600&q=80" 
+                             alt="Custom Gift Hamper" 
+                             class="product-image w-full h-full object-cover transition-transform duration-700">
+                        <div class="product-overlay absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 flex items-center justify-center gap-3">
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="eye" class="w-5 h-5"></i>
+                            </button>
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="font-medium text-charcoal group-hover:text-brand-600 transition-colors">Luxury Gift Hamper</h3>
+                        <p class="text-sm text-gray-500 mt-1">Premium Collection</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="text-lg font-bold text-brand-600">₹1,999</span>
+                            <span class="text-sm text-gray-400 line-through">₹2,499</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card group stagger-item">
+                    <div class="relative aspect-[4/5] rounded-3xl overflow-hidden bg-gray-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600&q=80" 
+                             alt="Customized Keychain" 
+                             class="product-image w-full h-full object-cover transition-transform duration-700">
+                        <div class="product-overlay absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 flex items-center justify-center gap-3">
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="eye" class="w-5 h-5"></i>
+                            </button>
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="font-medium text-charcoal group-hover:text-brand-600 transition-colors">Photo Keychain Set</h3>
+                        <p class="text-sm text-gray-500 mt-1">Set of 3 Keychains</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="text-lg font-bold text-brand-600">₹399</span>
+                            <span class="text-sm text-gray-400 line-through">₹599</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card group stagger-item">
+                    <div class="relative aspect-[4/5] rounded-3xl overflow-hidden bg-gray-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=600&q=80" 
+                             alt="Customized T-Shirt" 
+                             class="product-image w-full h-full object-cover transition-transform duration-700">
+                        <div class="product-overlay absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 flex items-center justify-center gap-3">
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="eye" class="w-5 h-5"></i>
+                            </button>
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="badge bg-brand-600 text-white text-xs">Trending</span>
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="font-medium text-charcoal group-hover:text-brand-600 transition-colors">Custom T-Shirt</h3>
+                        <p class="text-sm text-gray-500 mt-1">Premium Cotton Print</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="text-lg font-bold text-brand-600">₹799</span>
+                            <span class="text-sm text-gray-400 line-through">₹999</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card group stagger-item">
+                    <div class="relative aspect-[4/5] rounded-3xl overflow-hidden bg-gray-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&q=80" 
+                             alt="Customized Lamp" 
+                             class="product-image w-full h-full object-cover transition-transform duration-700">
+                        <div class="product-overlay absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 flex items-center justify-center gap-3">
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="eye" class="w-5 h-5"></i>
+                            </button>
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="font-medium text-charcoal group-hover:text-brand-600 transition-colors">3D Illusion Lamp</h3>
+                        <p class="text-sm text-gray-500 mt-1">LED Night Lamp</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="text-lg font-bold text-brand-600">₹1,299</span>
+                            <span class="text-sm text-gray-400 line-through">₹1,699</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card group stagger-item">
+                    <div class="relative aspect-[4/5] rounded-3xl overflow-hidden bg-gray-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80" 
+                             alt="Customized Calendar" 
+                             class="product-image w-full h-full object-cover transition-transform duration-700">
+                        <div class="product-overlay absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 flex items-center justify-center gap-3">
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="eye" class="w-5 h-5"></i>
+                            </button>
+                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="font-medium text-charcoal group-hover:text-brand-600 transition-colors">Photo Calendar</h3>
+                        <p class="text-sm text-gray-500 mt-1">Desk Calendar 2025</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <span class="text-lg font-bold text-brand-600">₹549</span>
+                            <span class="text-sm text-gray-400 line-through">₹749</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- GALLERY -->
-    <section class="section gallery-section" id="gallery">
-        <div class="section-header reveal">
-            <p class="section-label">Instagram Feed</p>
-            <h2 class="section-title">The Gallery</h2>
-        </div>
+    <!-- Why Choose Us -->
+    <section class="py-24 lg:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-50/50 to-gold-50/50"></div>
         
-        <div class="gallery-grid">
-            <div class="gallery-item tall reveal">
-                <img src="https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/646e3ed6ee5873eb96f51e0a610566a865f1d77a.jpg" alt="Gallery 1">
-                <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 stagger-item">
+                <span class="badge bg-white text-brand-700 mb-4 shadow-sm">Why Us</span>
+                <h2 class="font-serif text-4xl lg:text-5xl text-charcoal mb-4">Why Choose Us?</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">We believe every gift should tell a story. Here's why thousands trust us with their special moments.</p>
             </div>
-            <div class="gallery-item reveal">
-                <img src="https://kimi-web-img.moonshot.cn/img/highondrama.com/830942dadb9cb50cc3574d7296395889aa31525b.png" alt="Gallery 2">
-                <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
-            </div>
-            <div class="gallery-item reveal">
-                <img src="https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/8e28f538ed21625d10aa4444ab781c6f3b3259b4.jpg" alt="Gallery 3">
-                <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
-            </div>
-            <div class="gallery-item tall reveal">
-                <img src="https://kimi-web-img.moonshot.cn/img/www.crunchyfashion.com/c1d9770d7f65b3d61e874d9defaacdfe93fc4f21.jpg" alt="Gallery 4">
-                <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
-            </div>
-            <div class="gallery-item wide reveal">
-                <img src="https://kimi-web-img.moonshot.cn/img/content.jdmagicbox.com/920aa518ee6d759e0ea18ec39ada0872fe20afa4.jpg" alt="Gallery 5">
-                <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
-            </div>
-            <div class="gallery-item reveal">
-                <img src="https://kimi-web-img.moonshot.cn/img/romikas.com/2d5169a76246fb3746403b6fee56c7cc500d53b0.jpg" alt="Gallery 6">
-                <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
-            </div>
-            <div class="gallery-item reveal">
-                <img src="https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/14ce8d91e89bf311008b96039b5ac4f8d7165c97.jpg" alt="Gallery 7">
-                <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
-            </div>
-            <div class="gallery-item reveal">
-                <img src="https://kimi-web-img.moonshot.cn/img/images.meesho.com/e695a8a7b94ce9368c3c4f4c50fca42959f97740.webp" alt="Gallery 8">
-                <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
-            </div>
-        </div>
-        
-        <div style="text-align: center; margin-top: 50px;">
-            <a href="https://www.instagram.com/dramaonthego.in" target="_blank" class="btn-secondary">
-                <i class="fab fa-instagram" style="margin-right: 8px;"></i> Follow @dramaonthego.in
-            </a>
-        </div>
-    </section>
 
-    <!-- ABOUT -->
-    <section class="about-section" id="about">
-        <div class="about-image">
-            <img src="https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/83d045a25b4ee5dc780f54b343aea1628fc19545.jpg" alt="About Drama On The Go">
-        </div>
-        <div class="about-content reveal">
-            <p class="about-label">Our Story</p>
-            <h2 class="about-title">Crafting Drama,<br>One Piece at a Time</h2>
-            <p class="about-text">
-                Drama On The Go was born from a passion for bold, statement jewelry that speaks before you do. 
-                Founded by Ridhima Bhatia, every piece in our collection is thoughtfully curated to add that 
-                perfect touch of drama to your everyday look. From oxidized silver to contemporary designs, 
-                we believe jewelry should be as unique as the person wearing it. With 300+ happy customers 
-                across India, we are on a mission to make statement jewelry accessible to every nakhra-filled soul.
-            </p>
-            <div class="about-stats">
-                <div class="stat-item">
-                    <h3>300+</h3>
-                    <p>Happy Cuties</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-shadow duration-500 stagger-item group">
+                    <div class="w-16 h-16 bg-brand-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand-600 transition-colors duration-300">
+                        <i data-lucide="palette" class="w-8 h-8 text-brand-600 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-charcoal mb-3">Fully Customizable</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Every product can be personalized with your photos, names, and messages. Make it truly yours.</p>
                 </div>
-                <div class="stat-item">
-                    <h3>30+</h3>
-                    <p>Unique Designs</p>
+
+                <!-- Feature 2 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-shadow duration-500 stagger-item group">
+                    <div class="w-16 h-16 bg-gold-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gold-500 transition-colors duration-300">
+                        <i data-lucide="truck" class="w-8 h-8 text-gold-600 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-charcoal mb-3">All India Shipping</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">We deliver to every corner of India. From Kashmir to Kanyakumari, your gifts reach safely.</p>
                 </div>
-                <div class="stat-item">
-                    <h3>PAN</h3>
-                    <p>India Shipping</p>
+
+                <!-- Feature 3 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-shadow duration-500 stagger-item group">
+                    <div class="w-16 h-16 bg-brand-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand-600 transition-colors duration-300">
+                        <i data-lucide="shield-check" class="w-8 h-8 text-brand-600 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-charcoal mb-3">Premium Quality</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Only the finest materials used. Every product goes through strict quality checks before dispatch.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-shadow duration-500 stagger-item group">
+                    <div class="w-16 h-16 bg-gold-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gold-500 transition-colors duration-300">
+                        <i data-lucide="clock" class="w-8 h-8 text-gold-600 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-charcoal mb-3">Quick Turnaround</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Most orders dispatched within 24-48 hours. Express delivery options available for urgent needs.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- TESTIMONIALS -->
-    <section class="section testimonials-section" id="testimonials">
-        <div class="section-header reveal">
-            <p class="section-label">Love Notes</p>
-            <h2 class="section-title">What Cuties Say</h2>
-        </div>
-        
-        <div class="testimonials-grid">
-            <div class="testimonial-card reveal">
-                <div class="testimonial-stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div>
-                <p class="testimonial-text">"Absolutely obsessed with my oxidized jhumkas! The quality is unmatched and they look even better in person. Already placed my third order!"</p>
-                <p class="testimonial-author">Priya Sharma</p>
-                <p class="testimonial-location">Mumbai, Maharashtra</p>
+    <!-- Process Section -->
+    <section class="py-24 lg:py-32 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 stagger-item">
+                <span class="badge bg-brand-50 text-brand-700 mb-4">How It Works</span>
+                <h2 class="font-serif text-4xl lg:text-5xl text-charcoal mb-4">Simple 3-Step Process</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">Getting your customized gift is easier than you think. Just follow these simple steps.</p>
             </div>
-            <div class="testimonial-card reveal">
-                <div class="testimonial-stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div>
-                <p class="testimonial-text">"The packaging was so pretty I didn't want to open it! My statement necklace gets compliments every single time I wear it. Thank you Ridhima!"</p>
-                <p class="testimonial-author">Ananya Gupta</p>
-                <p class="testimonial-location">Delhi, NCR</p>
-            </div>
-            <div class="testimonial-card reveal">
-                <div class="testimonial-stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div>
-                <p class="testimonial-text">"Fast shipping to Bangalore and the pieces are exactly as shown on Instagram. The WhatsApp ordering was super smooth. Highly recommend!"</p>
-                <p class="testimonial-author">Meera Reddy</p>
-                <p class="testimonial-location">Bangalore, Karnataka</p>
+
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12 relative">
+                <!-- Connection Line -->
+                <div class="hidden md:block absolute top-24 left-1/4 right-1/4 h-0.5 bg-gradient-to-r from-brand-200 via-brand-400 to-brand-200"></div>
+
+                <!-- Step 1 -->
+                <div class="text-center stagger-item relative">
+                    <div class="w-20 h-20 mx-auto bg-brand-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-brand-500/30 mb-6 relative z-10">1</div>
+                    <div class="bg-gray-50 rounded-3xl p-8">
+                        <i data-lucide="image-plus" class="w-10 h-10 text-brand-600 mx-auto mb-4"></i>
+                        <h3 class="font-serif text-xl text-charcoal mb-3">Choose & Upload</h3>
+                        <p class="text-gray-500 text-sm">Select your favorite product and upload your photos or design. We accept all formats.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="text-center stagger-item relative">
+                    <div class="w-20 h-20 mx-auto bg-brand-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-brand-500/30 mb-6 relative z-10">2</div>
+                    <div class="bg-gray-50 rounded-3xl p-8">
+                        <i data-lucide="pen-tool" class="w-10 h-10 text-brand-600 mx-auto mb-4"></i>
+                        <h3 class="font-serif text-xl text-charcoal mb-3">We Design</h3>
+                        <p class="text-gray-500 text-sm">Our expert designers create a beautiful preview. Approve it or request changes.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="text-center stagger-item relative">
+                    <div class="w-20 h-20 mx-auto bg-brand-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-brand-500/30 mb-6 relative z-10">3</div>
+                    <div class="bg-gray-50 rounded-3xl p-8">
+                        <i data-lucide="package-check" class="w-10 h-10 text-brand-600 mx-auto mb-4"></i>
+                        <h3 class="font-serif text-xl text-charcoal mb-3">Delivered with Love</h3>
+                        <p class="text-gray-500 text-sm">We craft, pack, and ship your gift. Track your order until it reaches your doorstep.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-grid">
-            <div class="footer-brand">
-                <span class="logo-text">Drama <span>On The Go</span></span>
-                <p>Statement jewelry for the nakhra in you. Handcrafted with love, shipped with care. Every piece tells a story &mdash; make yours dramatic.</p>
-                <div class="footer-social">
-                    <a href="https://www.instagram.com/dramaonthego.in" target="_blank"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/917521900880" target="_blank"><i class="fab fa-whatsapp"></i></a>
-                    <a href="#"><i class="fab fa-pinterest"></i></a>
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-24 lg:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-50/30 to-gold-50/30"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 stagger-item">
+                <span class="badge bg-white text-brand-700 mb-4 shadow-sm">Testimonials</span>
+                <h2 class="font-serif text-4xl lg:text-5xl text-charcoal mb-4">What Our Customers Say</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">Don't just take our word for it. Here's what 1700+ happy customers have to say.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Review 1 -->
+                <div class="testimonial-card bg-white rounded-3xl p-8 shadow-sm stagger-item">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"Absolutely loved the customized photo frame! The quality was amazing and it arrived perfectly packed. My friend was in tears seeing it. Highly recommend!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 font-bold">P</div>
+                        <div>
+                            <p class="font-medium text-charcoal">Priya Sharma</p>
+                            <p class="text-sm text-gray-400">Mumbai, Maharashtra</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="testimonial-card bg-white rounded-3xl p-8 shadow-sm stagger-item">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"Ordered a magic mug for my husband's birthday. The color changing effect is so cool! Delivery was super fast even to a small town. Will definitely order again."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gold-100 flex items-center justify-center text-gold-600 font-bold">R</div>
+                        <div>
+                            <p class="font-medium text-charcoal">Ritu Patel</p>
+                            <p class="text-sm text-gray-400">Ahmedabad, Gujarat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="testimonial-card bg-white rounded-3xl p-8 shadow-sm stagger-item">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"Best gifting experience ever! The corporate gift hampers we ordered for our team were beautifully crafted. Aswini was very responsive and helpful throughout."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 font-bold">A</div>
+                        <div>
+                            <p class="font-medium text-charcoal">Arun Kumar</p>
+                            <p class="text-sm text-gray-400">Bangalore, Karnataka</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="testimonial-card bg-white rounded-3xl p-8 shadow-sm stagger-item">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"The customized cushion with our wedding photo turned out gorgeous! Print quality is excellent and the velvet fabric feels so premium. Thank you team!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gold-100 flex items-center justify-center text-gold-600 font-bold">S</div>
+                        <div>
+                            <p class="font-medium text-charcoal">Sneha Gupta</p>
+                            <p class="text-sm text-gray-400">Delhi, NCR</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="testimonial-card bg-white rounded-3xl p-8 shadow-sm stagger-item">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"I've ordered 5 times already and every single time the experience has been flawless. The 3D lamp is my favorite product. Keep up the amazing work!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 font-bold">V</div>
+                        <div>
+                            <p class="font-medium text-charcoal">Vikram Rao</p>
+                            <p class="text-sm text-gray-400">Hyderabad, Telangana</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="testimonial-card bg-white rounded-3xl p-8 shadow-sm stagger-item">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-gold-400 fill-gold-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"Ordered a gift hamper for my mom's birthday. The packaging was beautiful and the products inside were top-notch. She absolutely loved it!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gold-100 flex items-center justify-center text-gold-600 font-bold">N</div>
+                        <div>
+                            <p class="font-medium text-charcoal">Neha Joshi</p>
+                            <p class="text-sm text-gray-400">Pune, Maharashtra</p>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="footer-col">
-                <h4>Shop</h4>
-                <a href="#products" onclick="filterProducts('earrings')">Earrings</a>
-                <a href="#products" onclick="filterProducts('necklace')">Necklaces</a>
-                <a href="#products" onclick="filterProducts('ring')">Rings</a>
-                <a href="#products" onclick="filterProducts('bracelet')">Bracelets</a>
-                <a href="#products" onclick="filterProducts('maangtikka')">Maang Tikka</a>
-            </div>
-            <div class="footer-col">
-                <h4>Help</h4>
-                <a href="#" onclick="showToast('Shipping Policy coming soon!')">Shipping Policy</a>
-                <a href="#" onclick="showToast('Return Policy coming soon!')">Returns & Exchanges</a>
-                <a href="#" onclick="showToast('Size Guide coming soon!')">Size Guide</a>
-                <a href="#" onclick="showToast('FAQ coming soon!')">FAQ</a>
-            </div>
-            <div class="footer-col">
-                <h4>Contact</h4>
-                <a href="https://wa.me/917521900880" target="_blank">WhatsApp: +91 75219 00880</a>
-                <a href="https://www.instagram.com/dramaonthego.in" target="_blank">Instagram: @dramaonthego.in</a>
-                <a href="mailto:hello@dramaonthego.in">hello@dramaonthego.in</a>
-                <a href="#">PAN India Shipping</a>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 lg:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-600 to-brand-800"></div>
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-gold-400 rounded-full blur-3xl translate-x-1/2 translate-y-1/2"></div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 stagger-item">
+            <h2 class="font-serif text-4xl lg:text-6xl text-white mb-6">Ready to Create Something Special?</h2>
+            <p class="text-white/80 text-lg mb-10 max-w-2xl mx-auto">Let's turn your memories into beautiful keepsakes. Get in touch with us and we'll help you create the perfect gift.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/919876543210?text=Hi%20Aswini!%20I%20want%20to%20order%20a%20customized%20gift." target="_blank" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-brand-700 font-semibold rounded-full hover:bg-gold-50 transition-all duration-300 hover:shadow-xl hover:scale-105">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Order on WhatsApp
+                </a>
+                <a href="#products" class="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-white text-white font-semibold rounded-full hover:bg-white/10 transition-all duration-300">
+                    Browse Products
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </a>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2024 Drama On The Go by Ridhima Bhatia. All rights reserved. Made with &#10084; and a little drama.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 lg:py-32 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+                <!-- Contact Info -->
+                <div class="stagger-item">
+                    <span class="badge bg-brand-50 text-brand-700 mb-4">Get in Touch</span>
+                    <h2 class="font-serif text-4xl lg:text-5xl text-charcoal mb-6">Let's Create Magic Together</h2>
+                    <p class="text-gray-500 mb-10 leading-relaxed">Have a special idea in mind? Or need help choosing the perfect gift? We're just a message away. Reach out to us and let's make something beautiful.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-50 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-brand-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-charcoal mb-1">Location</h4>
+                                <p class="text-gray-500 text-sm">Shipping All Over India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-50 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="phone" class="w-5 h-5 text-brand-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-charcoal mb-1">WhatsApp / Call</h4>
+                                <p class="text-gray-500 text-sm">+91 98765 43210</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-50 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="mail" class="w-5 h-5 text-brand-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-charcoal mb-1">Email</h4>
+                                <p class="text-gray-500 text-sm">customizedgiftsbyaswini@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-50 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="clock" class="w-5 h-5 text-brand-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-charcoal mb-1">Working Hours</h4>
+                                <p class="text-gray-500 text-sm">Mon - Sat: 10:00 AM - 8:00 PM IST</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10">
+                        <p class="text-sm text-gray-500 mb-4">Follow us on Instagram</p>
+                        <a href="https://www.instagram.com/customizedgifts_byaswini" target="_blank" class="inline-flex items-center gap-3 px-6 py-3 bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 text-white rounded-2xl hover:shadow-lg hover:shadow-pink-500/30 transition-all">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                            <span class="font-medium">@customizedgifts_byaswini</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="stagger-item">
+                    <div class="bg-gray-50 rounded-3xl p-8 lg:p-10 shadow-sm">
+                        <h3 class="font-serif text-2xl text-charcoal mb-2">Send a Message</h3>
+                        <p class="text-gray-500 text-sm mb-8">Fill out the form below and we'll get back to you within 24 hours.</p>
+
+                        <form id="contactForm" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                                    <input type="text" id="name" placeholder="John Doe" class="input-field" required>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                    <input type="tel" id="phone" placeholder="+91 98765 43210" class="input-field" required>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                <input type="email" id="email" placeholder="john@example.com" class="input-field" required>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Occasion</label>
+                                <select id="occasion" class="input-field">
+                                    <option value="">Select an occasion</option>
+                                    <option value="birthday">Birthday</option>
+                                    <option value="anniversary">Anniversary</option>
+                                    <option value="wedding">Wedding</option>
+                                    <option value="corporate">Corporate</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea id="message" rows="4" placeholder="Tell us about your gift idea..." class="input-field resize-none" required></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full btn-primary flex items-center justify-center gap-2">
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                                <span>Send Message</span>
+                            </button>
+                        </form>
+
+                        <!-- WhatsApp Direct CTA -->
+                        <div class="mt-6 pt-6 border-t border-gray-200 text-center">
+                            <p class="text-sm text-gray-500 mb-3">Prefer WhatsApp?</p>
+                            <a href="https://wa.me/919876543210?text=Hi%20Aswini!%20I%20want%20to%20order%20a%20customized%20gift." 
+                               target="_blank" 
+                               class="inline-flex items-center gap-2 px-6 py-3 bg-green-500 text-white rounded-full hover:bg-green-600 transition-all hover:shadow-lg hover:shadow-green-500/30">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                <span class="font-medium">Chat on WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12">
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white font-bold text-xl">
+                            A
+                        </div>
+                        <div>
+                            <div class="font-script text-2xl text-brand-300 leading-none">Aswini</div>
+                            <div class="text-[10px] tracking-[0.3em] text-gray-400 uppercase">Customized Gifts</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">One stop destination for all your gifting needs. Handcrafted with love, delivered with care.</p>
+                    <div class="flex gap-3">
+                        <a href="https://www.instagram.com/customizedgifts_byaswini" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-600 transition-colors">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-600 transition-colors">
+                            <i data-lucide="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-600 transition-colors">
+                            <i data-lucide="twitter" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-serif text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Home</a></li>
+                        <li><a href="#categories" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Categories</a></li>
+                        <li><a href="#products" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Products</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Reviews</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div>
+                    <h4 class="font-serif text-lg mb-6">Categories</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Birthday Gifts</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Anniversary Gifts</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Couple Gifts</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Corporate Gifts</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-300 transition-colors text-sm">Custom Hampers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-serif text-lg mb-6">Contact</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="phone" class="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0"></i>
+                            <span class="text-gray-400 text-sm">+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="mail" class="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0"></i>
+                            <span class="text-gray-400 text-sm">customizedgiftsbyaswini@gmail.com</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="clock" class="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0"></i>
+                            <span class="text-gray-400 text-sm">Mon - Sat: 10AM - 8PM IST</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="truck" class="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0"></i>
+                            <span class="text-gray-400 text-sm">Shipping All Over India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-gray-500 text-sm">© 2025 Customized Gifts by Aswini. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">Shipping Policy</a>
+                </div>
+            </div>
         </div>
     </footer>
 
-    <!-- FLOATING WHATSAPP -->
-    <div class="floating-whatsapp">
-        <a href="https://wa.me/917521900880?text=Hi%20Drama%20On%20The%20Go!%20I%20saw%20your%20website%20and%20want%20to%20place%20an%20order%20%F0%9F%92%8E" target="_blank">
-            <div class="pulse"></div>
-            <i class="fab fa-whatsapp"></i>
-            <span class="floating-whatsapp-tooltip">Chat on WhatsApp</span>
-        </a>
-    </div>
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hi%20Aswini!%20I'm%20interested%20in%20customized%20gifts." 
+       target="_blank"
+       class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center text-white shadow-lg shadow-green-500/30 whatsapp-float hover:scale-110 transition-transform"
+       aria-label="Chat on WhatsApp">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
 
-    <!-- PRODUCT MODAL -->
-    <div class="modal-overlay" id="productModal">
-        <div class="product-modal" id="modalContent">
-            <!-- Injected via JS -->
-        </div>
-    </div>
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-24 right-6 z-40 w-12 h-12 bg-brand-600 rounded-full flex items-center justify-center text-white shadow-lg opacity-0 pointer-events-none transition-all duration-300 hover:bg-brand-700 hover:scale-110">
+        <i data-lucide="arrow-up" class="w-5 h-5"></i>
+    </button>
 
-    <!-- CHECKOUT MODAL -->
-    <div class="modal-overlay" id="checkoutModal">
-        <div class="checkout-modal">
-            <button class="modal-close" onclick="closeCheckout()"><i class="fas fa-times"></i></button>
-            <h2 class="checkout-title">Secure Checkout</h2>
-            
-            <form id="checkoutForm" onsubmit="processCheckout(event)">
-                <div class="form-row">
-                    <div class="form-group">
-                        <label>First Name</label>
-                        <input type="text" required placeholder="Ridhima">
-                    </div>
-                    <div class="form-group">
-                        <label>Last Name</label>
-                        <input type="text" required placeholder="Bhatia">
-                    </div>
-                </div>
-                
-                <div class="form-group">
-                    <label>Email</label>
-                    <input type="email" required placeholder="you@example.com">
-                </div>
-                
-                <div class="form-group">
-                    <label>Phone</label>
-                    <input type="tel" required placeholder="+91 98765 43210">
-                </div>
-                
-                <div class="form-group">
-                    <label>Shipping Address</label>
-                    <textarea rows="3" required placeholder="Full address with PIN code"></textarea>
-                </div>
-                
-                <div class="form-group">
-                    <label>City & State</label>
-                    <input type="text" required placeholder="Kanpur, Uttar Pradesh">
-                </div>
-                
-                <p style="font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 15px; color: var(--text-muted);">Payment Method</p>
-                <div class="payment-methods">
-                    <div class="payment-method active" onclick="selectPayment(this)">
-                        <i class="fas fa-qrcode"></i>
-                        <span>UPI / QR</span>
-                    </div>
-                    <div class="payment-method" onclick="selectPayment(this)">
-                        <i class="fas fa-money-bill-wave"></i>
-                        <span>Cash on Delivery</span>
-                    </div>
-                    <div class="payment-method" onclick="selectPayment(this)">
-                        <i class="fab fa-cc-visa"></i>
-                        <span>Card</span>
-                    </div>
-                </div>
-                
-                <button type="submit" class="btn-add-cart" style="width: 100%;">
-                    <i class="fas fa-lock"></i> Place Order Securely
+    <!-- Cart Sidebar (Hidden by default) -->
+    <div id="cartSidebar" class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-white shadow-2xl transform translate-x-full transition-transform duration-500">
+        <div class="h-full flex flex-col">
+            <div class="p-6 border-b border-gray-100 flex items-center justify-between">
+                <h3 class="font-serif text-xl text-charcoal">Your Cart</h3>
+                <button id="closeCart" class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5 text-gray-500"></i>
                 </button>
-            </form>
-        </div>
-    </div>
-
-    <!-- CART SIDEBAR -->
-    <div class="cart-sidebar" id="cartSidebar">
-        <div class="cart-header">
-            <h3>Your Bag</h3>
-            <button class="cart-close" onclick="toggleCart()"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="cart-items" id="cartItems">
-            <!-- Injected via JS -->
-        </div>
-        <div class="cart-footer" id="cartFooter" style="display: none;">
-            <div class="cart-total">
-                <span>Total</span>
-                <span id="cartTotal">₹0</span>
             </div>
-            <button class="cart-checkout" onclick="openCheckout()">
-                <i class="fas fa-lock"></i> Proceed to Checkout
-            </button>
-            <button class="cart-whatsapp" onclick="orderViaWhatsApp()">
-                <i class="fab fa-whatsapp"></i> Order via WhatsApp
-            </button>
+            <div class="flex-1 overflow-y-auto p-6">
+                <div id="cartItems" class="space-y-4">
+                    <!-- Cart items will be dynamically added here -->
+                    <div class="text-center py-12">
+                        <i data-lucide="shopping-bag" class="w-12 h-12 text-gray-300 mx-auto mb-4"></i>
+                        <p class="text-gray-400">Your cart is empty</p>
+                        <a href="#products" class="inline-block mt-4 text-brand-600 font-medium hover:underline">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+            <div class="p-6 border-t border-gray-100 bg-gray-50">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-gray-600">Subtotal</span>
+                    <span class="font-bold text-charcoal text-lg" id="cartTotal">₹0</span>
+                </div>
+                <a href="https://wa.me/919876543210?text=Hi%20Aswini!%20I%20want%20to%20place%20an%20order%20from%20my%20cart." 
+                   target="_blank"
+                   class="w-full btn-primary flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Order via WhatsApp</span>
+                </a>
+                <p class="text-xs text-gray-400 text-center mt-3">Clicking will open WhatsApp with your cart details</p>
+            </div>
+        </div>
+    </div>
+    <div id="cartOverlay" class="fixed inset-0 z-40 bg-black/50 opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+    <!-- Product Quick View Modal -->
+    <div id="productModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300" id="productModalContent">
+            <div class="p-6 lg:p-8">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="font-serif text-2xl text-charcoal" id="modalProductName">Product Name</h3>
+                    <button id="closeProductModal" class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+                        <i data-lucide="x" class="w-5 h-5 text-gray-500"></i>
+                    </button>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="aspect-square rounded-2xl overflow-hidden bg-gray-100">
+                        <img id="modalProductImage" src="" alt="" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <p class="text-gray-500 mb-4" id="modalProductDesc">Product description goes here.</p>
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-2xl font-bold text-brand-600" id="modalProductPrice">₹899</span>
+                            <span class="text-gray-400 line-through" id="modalProductOldPrice">₹1,299</span>
+                        </div>
+                        <div class="space-y-3">
+                            <a href="https://wa.me/919876543210?text=Hi%20Aswini!%20I%20want%20to%20order%20this%20product." 
+                               target="_blank"
+                               class="w-full btn-primary flex items-center justify-center gap-2">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span>Order on WhatsApp</span>
+                            </a>
+                            <button class="w-full btn-outline flex items-center justify-center gap-2" onclick="addToCart()">
+                                <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
-    <!-- TOAST -->
-    <div class="toast" id="toast"></div>
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 bg-charcoal text-white px-6 py-3 rounded-full shadow-xl transform translate-y-20 opacity-0 transition-all duration-300 flex items-center gap-3">
+        <i data-lucide="check-circle" class="w-5 h-5 text-green-400"></i>
+        <span id="toastMessage">Item added to cart!</span>
+    </div>
 
+    <!-- JavaScript -->
     <script>
-        // ===== PRODUCT DATA =====
-        const products = [
-            {
-                id: 1, name: "Elephant Tribal Jhumka", category: "earrings",
-                price: 899, originalPrice: 1299,
-                image: "https://kimi-web-img.moonshot.cn/img/m.media-amazon.com/013b5b2b61f9cbe716b28c3ec985140e371b00b8.jpg",
-                badge: "Bestseller",
-                description: "Handcrafted oxidized silver elephant tribal jhumka earrings with delicate pearl drops. Perfect for festive occasions and everyday drama.",
-                features: ["Oxidized silver plating", "Pearl drop details", "Lightweight & comfortable", "Push-back closure", "Anti-tarnish coating"]
-            },
-            {
-                id: 2, name: "Navratan Polki Kundan Set", category: "necklace",
-                price: 2499, originalPrice: 3499,
-                image: "https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/849f449943bed0a49e6066baf14bb83546932041.jpg",
-                badge: "New",
-                description: "A stunning Navratan polki kundan necklace set featuring vibrant gemstones. The perfect statement piece for weddings and celebrations.",
-                features: ["Navratan gemstone arrangement", "Kundan setting", "Includes matching earrings", "Adjustable dori", "Bridal collection"]
-            },
-            {
-                id: 3, name: "Turquoise Statement Earrings", category: "earrings",
-                price: 1199, originalPrice: 1599,
-                image: "https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/646e3ed6ee5873eb96f51e0a610566a865f1d77a.jpg",
-                badge: "",
-                description: "Bold oxidized statement earrings with turquoise stone center and pearl fringe. Adds the perfect pop of color to any outfit.",
-                features: ["Oxidized silver finish", "Turquoise center stone", "Pearl fringe detailing", "Hook closure", "Handcrafted"]
-            },
-            {
-                id: 4, name: "Silver Jhumka Hoops", category: "earrings",
-                price: 799, originalPrice: 1099,
-                image: "https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/8e28f538ed21625d10aa4444ab781c6f3b3259b4.jpg",
-                badge: "",
-                description: "Classic oxidized silver jhumka hoop earrings with intricate filigree work. Lightweight and perfect for daily wear with a touch of tradition.",
-                features: ["Oxidized silver", "Filigree pattern", "Bell jhumka design", "French hook", "Hypoallergenic"]
-            },
-            {
-                id: 5, name: "Tribal Coin Necklace", category: "necklace",
-                price: 1899, originalPrice: 2499,
-                image: "https://kimi-web-img.moonshot.cn/img/i.etsystatic.com/0f18d84bca0f6555d5c7324e5915ef0795c0de9c.jpg",
-                badge: "Trending",
-                description: "Layered tribal oxidized necklace with coin pendants and adjustable fit. A boho-chic masterpiece for the modern nakhra.",
-                features: ["Layered design", "Coin pendants", "Adjustable length", "Oxidized finish", "Boho aesthetic"]
-            },
-            {
-                id: 6, name: "Peacock Feather Danglers", category: "earrings",
-                price: 999, originalPrice: 1399,
-                image: "https://kimi-web-img.moonshot.cn/img/images.meesho.com/e695a8a7b94ce9368c3c4f4c50fca42959f97740.webp",
-                badge: "",
-                description: "Elegant peacock feather-inspired oxidized dangler earrings with ghungroo beads. Perfect for festive evenings and celebrations.",
-                features: ["Peacock motif", "Ghungroo beads", "Oxidized silver", "Push-back closure", "Festive wear"]
-            },
-            {
-                id: 7, name: "Parrot & Ruby Danglers", category: "earrings",
-                price: 1299, originalPrice: 1799,
-                image: "https://kimi-web-img.moonshot.cn/img/romikas.com/2d5169a76246fb3746403b6fee56c7cc500d53b0.jpg",
-                badge: "Limited",
-                description: "Unique parrot motif oxidized earrings with ruby-colored stones and pearl drops. A conversation starter for sure!",
-                features: ["Parrot design", "Ruby colored stones", "Pearl accents", "Oxidized finish", "Statement piece"]
-            },
-            {
-                id: 8, name: "Boho Long Necklace Set", category: "necklace",
-                price: 2199, originalPrice: 2999,
-                image: "https://kimi-web-img.moonshot.cn/img/www.crunchyfashion.com/c1d9770d7f65b3d61e874d9defaacdfe93fc4f21.jpg",
-                badge: "",
-                description: "Long boho oxidized necklace with matching jhum
-
-... [truncated for display] ...
-
-    });
-        document.getElementById('checkoutModal').addEventListener('click', (e) => {
-            if (e.target === e.currentTarget) closeCheckout();
+        // Initialize Lucide Icons
+        document.addEventListener('DOMContentLoaded', function() {
+            lucide.createIcons();
         });
 
-        // ===== ESCAPE KEY =====
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeProductModal();
-                closeCheckout();
-                document.getElementById('cartSidebar').classList.remove('open');
+        // Lenis Smooth Scroll
+        const lenis = new Lenis({
+            duration: 1.2,
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+            direction: 'vertical',
+            gestureDirection: 'vertical',
+            smooth: true,
+            smoothTouch: false,
+            touchMultiplier: 2,
+        });
+
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        // GSAP ScrollTrigger Integration with Lenis
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add((time) => {
+            lenis.raf(time * 1000);
+        });
+        gsap.ticker.lagSmoothing(0);
+
+        // Page Loader
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+                initAnimations();
+            }, 1500);
+        });
+
+        // Custom Cursor (Desktop only)
+        const cursor = document.getElementById('cursor');
+        if (window.innerWidth > 1024 && cursor) {
+            document.addEventListener('mousemove', (e) => {
+                cursor.style.left = e.clientX - 10 + 'px';
+                cursor.style.top = e.clientY - 10 + 'px';
+            });
+
+            document.querySelectorAll('a, button, .product-card, .category-card').forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    cursor.style.transform = 'scale(2)';
+                    cursor.style.opacity = '0.5';
+                });
+                el.addEventListener('mouseleave', () => {
+                    cursor.style.transform = 'scale(1)';
+                    cursor.style.opacity = '1';
+                });
+            });
+        }
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        const navGlass = document.getElementById('navGlass');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('py-2');
+                navGlass.classList.add('opacity-100');
+                navGlass.classList.remove('opacity-0');
+            } else {
+                navbar.classList.remove('py-2');
+                navGlass.classList.remove('opacity-100');
+                navGlass.classList.add('opacity-0');
             }
+        });
+
+        // Mobile Menu
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        let menuOpen = false;
+
+        menuBtn.addEventListener('click', () => {
+            menuOpen = !menuOpen;
+            if (menuOpen) {
+                mobileMenu.classList.remove('translate-x-full');
+                lenis.stop();
+            } else {
+                mobileMenu.classList.add('translate-x-full');
+                lenis.start();
+            }
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+                menuOpen = false;
+                lenis.start();
+            });
+        });
+
+        // Search Modal
+        const searchBtn = document.getElementById('searchBtn');
+        const searchModal = document.getElementById('searchModal');
+        const closeSearch = document.getElementById('closeSearch');
+        const searchBox = document.getElementById('searchBox');
+
+        searchBtn.addEventListener('click', () => {
+            searchModal.classList.remove('opacity-0', 'pointer-events-none');
+            searchModal.classList.add('opacity-100', 'pointer-events-auto');
+            searchBox.classList.remove('scale-95');
+            searchBox.classList.add('scale-100');
+            document.getElementById('searchInput').focus();
+            lenis.stop();
+        });
+
+        function closeSearchModal() {
+            searchModal.classList.add('opacity-0', 'pointer-events-none');
+            searchModal.classList.remove('opacity-100', 'pointer-events-auto');
+            searchBox.classList.add('scale-95');
+            searchBox.classList.remove('scale-100');
+            lenis.start();
+        }
+
+        closeSearch.addEventListener('click', closeSearchModal);
+        searchModal.addEventListener('click', (e) => {
+            if (e.target === searchModal) closeSearchModal();
+        });
+
+        // Cart Sidebar
+        const cartBtn = document.getElementById('cartBtn');
+        const cartSidebar = document.getElementById('cartSidebar');
+        const closeCart = document.getElementById('closeCart');
+        const cartOverlay = document.getElementById('cartOverlay');
+        let cart = [];
+
+        cartBtn.addEventListener('click', () => {
+            cartSidebar.classList.remove('translate-x-full');
+            cartOverlay.classList.remove('opacity-0', 'pointer-events-none');
+            cartOverlay.classList.add('opacity-100', 'pointer-events-auto');
+            lenis.stop();
+        });
+
+        function closeCartSidebar() {
+            cartSidebar.classList.add('translate-x-full');
+            cartOverlay.classList.add('opacity-0', 'pointer-events-none');
+            cartOverlay.classList.remove('opacity-100', 'pointer-events-auto');
+            lenis.start();
+        }
+
+        closeCart.addEventListener('click', closeCartSidebar);
+        cartOverlay.addEventListener('click', closeCartSidebar);
+
+        // Add to Cart Functionality
+        function addToCart(product) {
+            cart.push(product);
+            updateCartUI();
+            showToast('Item added to cart!');
+            closeProductModal();
+        }
+
+        function updateCartUI() {
+            const cartItems = document.getElementById('cartItems');
+            const cartTotal = document.getElementById('cartTotal');
+            const cartBadge = document.querySelector('#cartBtn span');
+
+            cartBadge.textContent = cart.length;
+
+            if (cart.length === 0) {
+                cartItems.innerHTML = `
+                    <div class="text-center py-12">
+                        <i data-lucide="shopping-bag" class="w-12 h-12 text-gray-300 mx-auto mb-4"></i>
+                        <p class="text-gray-400">Your cart is empty</p>
+                        <a href="#products" onclick="closeCartSidebar()" class="inline-block mt-4 text-brand-600 font-medium hover:underline">Continue Shopping</a>
+                    </div>
+                `;
+                cartTotal.textContent = '₹0';
+            } else {
+                let total = 0;
+                cartItems.innerHTML = cart.map((item, index) => {
+                    total += item.price;
+                    return `
+                        <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-2xl">
+                            <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover">
+                            <div class="flex-1">
+                                <h4 class="font-medium text-charcoal text-sm">${item.name}</h4>
+                                <p class="text-brand-600 font-bold">₹${item.price}</p>
+                            </div>
+                            <button onclick="removeFromCart(${index})" class="p-2 rounded-full hover:bg-red-50 text-gray-400 hover:text-red-500 transition-colors">
+                                <i data-lucide="trash-2" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    `;
+                }).join('');
+                cartTotal.textContent = '₹' + total;
+            }
+            lucide.createIcons();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+            showToast('Item removed from cart');
+        }
+
+        // Toast Notification
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3000);
+        }
+
+        // Product Modal
+        const productModal = document.getElementById('productModal');
+        const productModalContent = document.getElementById('productModalContent');
+
+        document.querySelectorAll('.product-card').forEach(card => {
+            const viewBtn = card.querySelector('button:first-child');
+            if (viewBtn) {
+                viewBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const name = card.querySelector('h3').textContent;
+                    const desc = card.querySelector('p').textContent;
+                    const price = card.querySelector('.text-brand-600').textContent;
+                    const oldPrice = card.querySelector('.line-through')?.textContent || '';
+                    const image = card.querySelector('img').src;
+
+                    document.getElementById('modalProductName').textContent = name;
+                    document.getElementById('modalProductDesc').textContent = desc;
+                    document.getElementById('modalProductPrice').textContent = price;
+                    document.getElementById('modalProductOldPrice').textContent = oldPrice;
+                    document.getElementById('modalProductImage').src = image;
+                    document.getElementById('modalProductImage').alt = name;
+
+                    productModal.classList.remove('opacity-0', 'pointer-events-none');
+                    productModal.classList.add('opacity-100', 'pointer-events-auto');
+                    productModalContent.classList.remove('scale-95');
+                    productModalContent.classList.add('scale-100');
+                    lenis.stop();
+                });
+            }
+        });
+
+        function closeProductModal() {
+            productModal.classList.add('opacity-0', 'pointer-events-none');
+            productModal.classList.remove('opacity-100', 'pointer-events-auto');
+            productModalContent.classList.add('scale-95');
+            productModalContent.classList.remove('scale-100');
+            lenis.start();
+        }
+
+        document.getElementById('closeProductModal').addEventListener('click', closeProductModal);
+        productModal.addEventListener('click', (e) => {
+            if (e.target === productModal) closeProductModal();
+        });
+
+        // Contact Form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const occasion = document.getElementById('occasion').value;
+            const message = document.getElementById('message').value;
+
+            const whatsappMessage = `Hi Aswini!%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AEmail: ${encodeURIComponent(email)}%0AOccasion: ${encodeURIComponent(occasion || 'Not specified')}%0AMessage: ${encodeURIComponent(message)}%0A%0AI'm interested in customized gifts. Please contact me.`;
+
+            window.open(`https://wa.me/919876543210?text=${whatsappMessage}`, '_blank');
+
+            showToast('Redirecting to WhatsApp...');
+            this.reset();
+        });
+
+        // Back to Top
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.classList.remove('opacity-0', 'pointer-events-none');
+                backToTop.classList.add('opacity-100', 'pointer-events-auto');
+            } else {
+                backToTop.classList.add('opacity-0', 'pointer-events-none');
+                backToTop.classList.remove('opacity-100', 'pointer-events-auto');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            lenis.scrollTo(0, { duration: 1.5 });
+        });
+
+        // GSAP Animations
+        function initAnimations() {
+            // Hero Animations
+            gsap.to('.hero-badge', {
+                opacity: 1,
+                y: 0,
+                duration: 0.8,
+                delay: 0.3,
+                ease: 'power3.out'
+            });
+
+            gsap.from('.hero-title span', {
+                y: 100,
+                opacity: 0,
+                duration: 1,
+                stagger: 0.15,
+                delay: 0.5,
+                ease: 'power3.out'
+            });
+
+            gsap.to('.hero-desc', {
+                opacity: 1,
+                y: 0,
+                duration: 0.8,
+                delay: 1,
+                ease: 'power3.out'
+            });
+
+            gsap.to('.hero-buttons', {
+                opacity: 1,
+                y: 0,
+                duration: 0.8,
+                delay: 1.2,
+                ease: 'power3.out'
+            });
+
+            gsap.to('.hero-trust', {
+                opacity: 1,
+                y: 0,
+                duration: 0.8,
+                delay: 1.4,
+                ease: 'power3.out'
+            });
+
+            gsap.to('.hero-image', {
+                opacity: 1,
+                scale: 1,
+                duration: 1.2,
+                delay: 0.8,
+                ease: 'power3.out'
+            });
+
+            // Stagger Items Scroll Animation
+            gsap.utils.toArray('.stagger-item').forEach((item, i) => {
+                gsap.to(item, {
+                    scrollTrigger: {
+                        trigger: item,
+                        start: 'top 85%',
+                        toggleActions: 'play none none none'
+                    },
+                    opacity: 1,
+                    y: 0,
+                    duration: 0.8,
+                    ease: 'power3.out'
+                });
+            });
+
+            // Parallax Effects
+            gsap.to('.hero-image', {
+                scrollTrigger: {
+                    trigger: '#home',
+                    start: 'top top',
+                    end: 'bottom top',
+                    scrub: 1
+                },
+                y: 100,
+                ease: 'none'
+            });
+
+            // Category Cards Stagger
+            gsap.from('.category-card', {
+                scrollTrigger: {
+                    trigger: '#categories',
+                    start: 'top 70%'
+                },
+                y: 60,
+                opacity: 0,
+                duration: 0.8,
+                stagger: 0.15,
+                ease: 'power3.out'
+            });
+
+            // Product Cards Stagger
+            gsap.from('.product-card', {
+                scrollTrigger: {
+                    trigger: '#products',
+                    start: 'top 70%'
+                },
+                y: 60,
+                opacity: 0,
+                duration: 0.8,
+                stagger: 0.1,
+                ease: 'power3.out'
+            });
+        }
+
+        // Magnetic Button Effect
+        document.querySelectorAll('.magnetic-btn').forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                btn.style.transform = `translate(${x * 0.2}px, ${y * 0.2}px)`;
+            });
+
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = 'translate(0, 0)';
+            });
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    lenis.scrollTo(target, {
+                        offset: -80,
+                        duration: 1.5
+                    });
+                }
+            });
+        });
+
+        // Search Functionality
+        const searchInput = document.getElementById('searchInput');
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase();
+            const products = document.querySelectorAll('.product-card');
+
+            products.forEach(product => {
+                const name = product.querySelector('h3').textContent.toLowerCase();
+                const desc = product.querySelector('p').textContent.toLowerCase();
+
+                if (name.includes(query) || desc.includes(query)) {
+                    product.style.display = 'block';
+                } else {
+                    product.style.display = query === '' ? 'block' : 'none';
+                }
+            });
+        });
+
+        // Popular Search Tags
+        document.querySelectorAll('#searchModal .rounded-full').forEach(tag => {
+            tag.addEventListener('click', () => {
+                searchInput.value = tag.textContent;
+                searchInput.dispatchEvent(new Event('input'));
+                closeSearchModal();
+                lenis.scrollTo('#products', { offset: -80 });
+            });
         });
     </script>
 </body>
